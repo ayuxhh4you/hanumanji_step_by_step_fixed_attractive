@@ -1,0 +1,3 @@
+svgpathtools
+svg.path
+tqdm
